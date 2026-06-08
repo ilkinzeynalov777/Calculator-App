@@ -1,0 +1,16 @@
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\bin\Debug\net10.0-windows\Calculator_App.exe
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\bin\Debug\net10.0-windows\Calculator_App.deps.json
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\bin\Debug\net10.0-windows\Calculator_App.runtimeconfig.json
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\bin\Debug\net10.0-windows\Calculator_App.dll
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\bin\Debug\net10.0-windows\Calculator_App.pdb
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\obj\Debug\net10.0-windows\Calculator_App.Application.resources
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\obj\Debug\net10.0-windows\Calculator_App.csproj.GenerateResource.cache
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\obj\Debug\net10.0-windows\Calculator_App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\obj\Debug\net10.0-windows\Calculator_App.AssemblyInfoInputs.cache
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\obj\Debug\net10.0-windows\Calculator_App.AssemblyInfo.cs
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\obj\Debug\net10.0-windows\Calculator_App.csproj.CoreCompileInputs.cache
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\obj\Debug\net10.0-windows\Calculator_App.dll
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\obj\Debug\net10.0-windows\refint\Calculator_App.dll
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\obj\Debug\net10.0-windows\Calculator_App.pdb
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\obj\Debug\net10.0-windows\Calculator_App.genruntimeconfig.cache
+C:\Users\ILKIN.ZEYNALOV\source\repos\Calculator_App\Calculator_App\obj\Debug\net10.0-windows\ref\Calculator_App.dll
